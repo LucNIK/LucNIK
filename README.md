@@ -15,7 +15,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LucNIK/LucNIK/output/hero-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/LucNIK/LucNIK/output/hero-light.svg">
-  <img alt="Luc NIK — Software Engineer · AI/ML · FinTech · Web3" src="https://raw.githubusercontent.com/LucNIK/LucNIK/output/hero-light.svg">
 </picture>
 </a>
 
