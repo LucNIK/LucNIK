@@ -56,7 +56,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LucNIK/LucNIK/output/focus-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/LucNIK/LucNIK/output/focus-light.svg">
-  <img alt="Focus: AI / ML, FinTech, Web3, Cloud" src="https://raw.githubusercontent.com/LucNIK/LucNIK/output/focus-light.svg">
 </picture>
 
 <br><br>
